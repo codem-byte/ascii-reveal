@@ -8,3 +8,4 @@ demo/dist/
 bench-*.json
 scripts/skeleton-bench/pages/
 scripts/skeleton-bench/results.json
+config.bat

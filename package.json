@@ -56,8 +56,8 @@
     "motion"
   ],
   "scripts": {
-    "build": "tsup",
-    "dev": "tsup --watch",
+    "build": "node init && tsup",
+    "dev": "node init && tsup --watch",
     "typecheck": "tsc --noEmit",
     "demo": "npm --prefix demo run dev",
     "prepublishOnly": "npm run build",
